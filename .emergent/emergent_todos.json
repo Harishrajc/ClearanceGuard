@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Phase 1: POC core (LLM JSON dossier + deterministic engine + graph growth)",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2: Get design guidelines (clean/minimal) from design_agent",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2: Backend engine + REST endpoints + MongoDB seed",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2: Frontend demo app (dashboard, simulate, graph, outcome, voice, pricing, email)",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2: All user stories covered in dev",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2: End to End Testing using Testing Agent (21/21 backend, all frontend flows passed)",
+    "status": "completed"
+  }
+]
